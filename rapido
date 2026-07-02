@@ -1,0 +1,37 @@
+# Rapido Landing Page Clone
+
+## Overview
+This project is a Rapido-inspired landing page developed using only HTML5 and CSS3. It recreates the design and layout of the Rapido website to practice front-end web development, semantic HTML, and responsive web design.
+
+## Features
+- Responsive navigation bar
+- Hero section
+- Services section
+- "What We Offer" section
+- App download section
+- Footer with links
+- Clean and modern user interface
+
+## Technologies Used
+- HTML5
+- CSS3
+
+## Project Structure
+
+```
+rapido-clone/
+│── index.html
+│── rapido.css
+│── images/
+│── README.md
+```
+
+## How to Run
+1. Download or clone this repository.
+2. Open the `index.html` file in any web browser.
+
+## Purpose
+This project was developed to improve front-end development skills by recreating a real-world website using only HTML and CSS.
+
+## Author
+**Lavanya Puchakayala**
